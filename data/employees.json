@@ -1,0 +1,123 @@
+[
+    {
+        "id": "EMP001",
+        "nom": "Dr. Sophie Martin",
+        "role": "Pharmacien Titulaire",
+        "diplome": "Pharmacien",
+        "contrat": "CDI - Temps Plein",
+        "heures_hebdo": 35,
+        "competences": [
+            "Vaccination",
+            "Orthopédie",
+            "Gestion"
+        ],
+        "jours_off_fixes": [
+            "Dimanche"
+        ],
+        "conges_en_cours": []
+    },
+    {
+        "id": "EMP002",
+        "nom": "Dr. Lucas Dupont",
+        "role": "Pharmacien Adjoint",
+        "diplome": "Pharmacien",
+        "contrat": "CDI - Temps Plein",
+        "heures_hebdo": 35,
+        "competences": [
+            "Vaccination",
+            "Conseils Dermatologiques"
+        ],
+        "jours_off_fixes": [
+            "Dimanche",
+            "Mercredi"
+        ],
+        "conges_en_cours": []
+    },
+    {
+        "id": "EMP007",
+        "nom": "Dr. Nadia Khelifi",
+        "role": "Pharmacien Adjoint",
+        "diplome": "Pharmacien",
+        "contrat": "CDI - Temps Plein",
+        "heures_hebdo": 35,
+        "competences": [
+            "Vaccination",
+            "Homéopathie"
+        ],
+        "jours_off_fixes": [
+            "Dimanche",
+            "Samedi"
+        ],
+        "conges_en_cours": []
+    },
+    {
+        "id": "EMP003",
+        "nom": "Marie Leroy",
+        "role": "Préparatrice en Pharmacie",
+        "diplome": "BP Préparateur",
+        "contrat": "CDI - Temps Plein",
+        "heures_hebdo": 35,
+        "competences": [
+            "Préparations Magistrales",
+            "Gestion Stock"
+        ],
+        "jours_off_fixes": [
+            "Dimanche",
+            "Samedi"
+        ],
+        "conges_en_cours": []
+    },
+    {
+        "id": "EMP004",
+        "nom": "Ahmed Benali",
+        "role": "Préparateur en Pharmacie",
+        "diplome": "BP Préparateur",
+        "contrat": "CDI - Temps Plein",
+        "heures_hebdo": 35,
+        "competences": [
+            "Orthopédie",
+            "Matériel Médical"
+        ],
+        "jours_off_fixes": [
+            "Dimanche",
+            "Jeudi"
+        ],
+        "conges_en_cours": []
+    },
+    {
+        "id": "EMP005",
+        "nom": "Chloé Petit",
+        "role": "Étudiante en Pharmacie (6ème année)",
+        "diplome": "Étudiant 6ème année",
+        "contrat": "CDD - Temps Partiel",
+        "heures_hebdo": 20,
+        "competences": [
+            "Comptoir",
+            "Conseil"
+        ],
+        "jours_off_fixes": [
+            "Dimanche",
+            "Lundi",
+            "Mardi"
+        ],
+        "conges_en_cours": []
+    },
+    {
+        "id": "EMP006",
+        "nom": "Julien Moreau",
+        "role": "Rayonniste",
+        "diplome": "Aucun diplôme pharmaceutique",
+        "contrat": "CDI - Temps Plein",
+        "heures_hebdo": 35,
+        "competences": [
+            "Mise en rayon",
+            "Réception Commandes",
+            "Parapharmacie"
+        ],
+        "jours_off_fixes": [
+            "Dimanche",
+            "Mercredi"
+        ],
+        "conges_en_cours": []
+    }
+]
